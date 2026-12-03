@@ -861,3 +861,26 @@ footer{
         align-items: start;
     }
 }
+
+#container-contato{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    background-color: #ce2340;
+}
+#container-contato form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    flex-wrap: wrap;
+    flex-direction: column;
+    background-color: #ff9cad;
+}
+.campo-formulario{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+}
+
