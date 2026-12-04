@@ -29,39 +29,41 @@
     </header>
     <main>
         <section id="container-contato">
-            <div>
-                <img src="" alt="">
+            <div class="container-contato-imagem">
+                <img src="https://www.worldatlas.com/r/w1200-q80/upload/e1/ff/d5/shutterstock-259688705.jpg" alt="">
             </div>
 
-            <form action="pages/contato.php" method="post">
-                <div class="campo-formulario">
-                    <label for="nome">Nome completo:</label>
-                    <input type="text" name="nome">
-                </div>
-                <div class="campo-formulario">
-                    <label for="email">Email:</label>
-                    <input type="email" name="email">
-                </div>
-                <div class="campo-formulario">
-                    <label for="telefone">Telefone:</label>
-                    <input type="tel" name="telefone" placeholder="(00) 0000-0000">
-                </div>
-                <div class="campo-formulario" id="radio">
-                    <label for="assunto">Assunto:</label>
-                    <div><input type="radio" name="assunto" id="sugestao"><label for="sugestao">Sugestão</label></div>
-                    <div><input type="radio" name="assunto" id="erroInfo"><label for="sugestao">Erro em informações</label></div>
-                    <div><input type="radio" name="assunto" id="duvida"><label for="duvida">Dúvidas</label></div>
-                    <div><input type="radio" name="assunto" id="outros"><label for="outros">Outros</label></div>
-                </div>
-                <div class="campo-formulario">
-                    <label for="mensagem">Mensagem:</label>
-                    <input type="text" name="mensagem">
-                </div>
-                <div class="botoes-formulario">
-                    <input type="submit" value="Enviar">
-                    <input type="submit" value="Limpar">
-                </div>
-            </form>
+            <div class="container-formulario">
+                <form action="pages/contato.php" method="post">
+                    <div class="campo-formulario">
+                        <label for="nome">Nome completo:</label>
+                        <input type="text" name="nome">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="email">Email:</label>
+                        <input type="email" name="email">
+                    </div>
+                    <div class="campo-formulario">
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" name="telefone" placeholder="(00) 0000-0000">
+                    </div>
+                    <div  id="radio">
+                        <label for="assunto">Assunto:</label>
+                        <div><input type="radio" name="assunto" id="sugestao"><label for="sugestao">Sugestão</label></div>
+                        <div><input type="radio" name="assunto" id="erroInfo"><label for="sugestao">Erro em informações</label></div>
+                        <div><input type="radio" name="assunto" id="duvida"><label for="duvida">Dúvidas</label></div>
+                        <div><input type="radio" name="assunto" id="outros"><label for="outros">Outros</label></div>
+                    </div>
+                    <div class="campo-formulario mensagem">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea name="mensagem"></textarea>
+                    </div>
+                    <div class="botoes-formulario">
+                        <input type="submit" value="Enviar">
+                        <input  id="limpar" value="Limpar" onclick="limparFormulario()">
+                    </div>
+                </form>
+            </div>
         </section>
     </main>
     <!--FOOTER-->
@@ -115,5 +117,6 @@
         </div>
     </footer>
     <script src="assets/script/script.js"></script>
+    <script src="assets/script/limparForm.js"></script>
 </body>
 </html>
